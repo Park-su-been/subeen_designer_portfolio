@@ -162,6 +162,7 @@ const CATS=[
 
 /* =====================================================================
    EDIT ME 3 — 작품 데이터 (추가/삭제는 이 배열에서만)
+   - 이미지: index.html 옆 images/ 폴더 (확장자 생략 가능), 영상: mp4/ 폴더
    - cat       : 위 CATS 의 id
    - hero/video: 대표 이미지(필수) / 대표 mp4(선택, 있으면 영상 우선)
    - gallery   : {src, type:'image'|'video', size:'full'|'h6'|'h4', cap}
@@ -172,7 +173,7 @@ const PROJECTS=[
 {
   id:'jellycat', cat:'3d-motion', title:'JELLYCAT', sub:'BRAND PROMOTION', field:'3D Motion Graphic', year:'2026',
   short:'인형이 요리처럼 탄생하는 다이너 공간을 3D 브랜드 프로모션으로 표현했습니다.',
-  hero:'assets/jellycat/hero.jpg', video:'assets/jellycat/hero.mp4',
+  hero:'images/jellycat_1', video:'',
   bg:'linear-gradient(135deg,#0d5663,#1a8fa0 55%,#f0a43a)', accent:'#1a8fa0',
   meta:{participation:'개인 프로젝트',period:'2026.03 ~ 2026.11',tools:'Cinema 4D · After Effects · Premiere Pro · Photoshop · Illustrator',time:'01:03'},
   intro:'젤리캣은 동물뿐만 아니라 일상적 오브제를 캐릭터로 재해석하며 고유한 감성과 세계관을 구축해 온 봉제인형 브랜드입니다. 본 작품은 젤리캣 다이너의 체험적 요소를 바탕으로, 인형이 요리처럼 탄생하는 공간을 3D 브랜드 프로모션으로 표현하였습니다.',
@@ -182,18 +183,16 @@ const PROJECTS=[
     {h:'LEARN POINT',t:'브랜드가 제공하는 경험을 하나의 서사와 움직임으로 재해석하는 과정을 경험하였다. 이를 통해 브랜드의 정체성을 단순한 이미지가 아닌 영상의 움직임과 공간으로 확장하여 표현하는 연출 역량을 발전시켰다.'}
   ],
   gallery:[
-    {src:'assets/jellycat/video-main.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
-    {src:'images/jellycat_1.png',size:'h4',cap:'MAIN RENDER — DINER EXTERIOR'},
-    {src:'assets/jellycat/render-02.jpg',size:'h4',cap:'MAIN RENDER — DINER INTERIOR'},
-    {src:'assets/jellycat/render-03.jpg',size:'h4',cap:'MAIN RENDER — CIRCUS STAGE'},
-    {src:'assets/jellycat/storyboard.jpg',size:'full',cap:'STORYBOARD'},
-    {src:'assets/jellycat/frames.jpg',size:'full',cap:'FINAL FRAMES'}
+    {src:'mp4/원본영상_전연프(디지털)_jellycat_박수빈.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
+    {src:'images/jellycat_2',size:'full',cap:'SUB IMAGE — DINER EXTERIOR · INTERIOR · CIRCUS STAGE'},
+    {src:'images/jellycat_3',size:'full',cap:'STORYBOARD'},
+    {src:'images/jellycat_4',size:'full',cap:'STYLE FRAME'}
   ]
 },
 {
   id:'gold-crack', cat:'3d-animation', title:'금 (GOLD & CRACK)', sub:'3D ANIMATION', field:'3D Animation', year:'2026',
   short:'색안경을 통해 바라보는 세상과 고정관념, 푸른 공간 속 주황색의 대비.',
-  hero:'assets/gold/hero.jpg', video:'',
+  hero:'images/gold_1', video:'',
   bg:'linear-gradient(135deg,#071a4d,#1e47b8 60%,#e08a2e)', accent:'#2a55c9',
   meta:{participation:'개인 프로젝트',period:'2026.03 ~ 2026.11',tools:'Cinema 4D · After Effects · Premiere Pro · Photoshop · Illustrator',time:'01:03'},
   intro:'우리는 저마다의 색안경을 통해 자신만의 방식으로 세상을 바라봅니다. 그러나 익숙한 시선이 유일한 기준이 되는 순간, 타인을 이해하는 대신 그들을 가두는 벽이 되기도 합니다. 균열이 생긴 푸른 세계 너머에서, 청경은 다른 시선이 만들어 내는 새로운 색과 가능성을 마주합니다.',
@@ -207,19 +206,16 @@ const PROJECTS=[
     {n:'주안 · Ju-an',t:'감정이 풍부하고 개방적인 성격으로, 주안 또한 자신만의 색과 시선으로 세상을 바라보는 인물이다. 청경의 푸른 세계 속에서는 어울리지 않는 주황색 오류처럼 보이지만, 주안에게 그것은 자신의 고유한 세계이자 정체성이다. 자신의 관점이 존중받지 못하고 타인의 기준에 의해 강제적으로 바뀌려고 할 때 강하게 저항하는 성격을 지니고 있다.'}
   ],
   gallery:[
-    {src:'assets/gold/video-main.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
-    {src:'assets/gold/render-01.jpg',size:'h4',cap:'BACKGROUND — STREET'},
-    {src:'assets/gold/render-02.jpg',size:'h4',cap:'SYNOPSIS — CHEONG-GYEONG'},
-    {src:'assets/gold/render-03.jpg',size:'h4',cap:'THEME — CRACKED LENS'},
-    {src:'assets/gold/characters.jpg',size:'full',cap:'CHARACTER — 청경 / 주안'},
-    {src:'assets/gold/storyboard.jpg',size:'full',cap:'STORYBOARD'},
-    {src:'assets/gold/frames.jpg',size:'full',cap:'FINAL FRAMES'}
+    {src:'mp4/원본영상_애니스튜_금_박수빈.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
+    {src:'images/gold_2',size:'full',cap:'BACKGROUND · SYNOPSIS · THEME'},
+    {src:'images/gold_4',size:'full',cap:'STORYBOARD'},
+    {src:'images/gold_5',size:'full',cap:'FINAL FRAMES'}
   ]
 },
 {
   id:'dabok', cat:'uiux', title:'DABOK 다복', sub:'우리 집에 딱 맞는 정보를 한눈에!', field:'UI/UX Design', year:'2026',
   short:'다자녀 가정을 위한 정책·혜택 추천 서비스. 모바일 UI, 캐릭터, 로고, 앱 아이콘, 홍보 영상, 인쇄물.',
-  hero:'assets/dabok/hero.jpg', video:'',
+  hero:'images/dabok_1', video:'',
   bg:'linear-gradient(135deg,#ff6b86,#ff9aae 60%,#ffd9e0)', accent:'#ff6b86',
   meta:{participation:'팀 프로젝트',contribution:'앱 40% · 영상 80% · 굿즈 40%',period:'2026.03 ~ 2026.11',tools:'Figma · After Effects · Premiere Pro · Illustrator · Photoshop'},
   intro:'DABOK은 다자녀 가정을 위한 정책·혜택 추천 서비스입니다. 가족 구성 및 자녀 연령, 거주 지역 등의 정보를 기반으로 각 가정에 필요한 지원 정책을 맞춤형으로 추천하고, 생활비 관리, 공동구매, 커뮤니티 기능을 통해 경제적 부담과 육아의 어려움을 줄일 수 있도록 돕습니다.',
@@ -230,24 +226,24 @@ const PROJECTS=[
   ],
   keywords:['CUSTOM RECOMMENDATION 맞춤 추천','ECONOMIZE 경제적 절감','SHARE INFORMATION 정보 공유','TRUST & RELIEF 신뢰와 안심'],
   gallery:[
-    {src:'assets/dabok/logo.jpg',size:'h6',cap:'LOGO — 다둥이 가정의 복지 + 다복한 삶'},
-    {src:'assets/dabok/character.jpg',size:'h6',cap:'CHARACTER — 참새 모티브, 함께하는 삶'},
-    {src:'assets/dabok/app-icon-color.jpg',size:'full',cap:'APP ICON · COLOR (MAIN #FF6B86)'},
-    {src:'assets/dabok/ui-flow.jpg',size:'full',cap:'MOBILE UI/UX — 마이홈 · 기록 · 지원 · 마켓 · 커뮤니티'},
-    {src:'assets/dabok/print.jpg',size:'full',cap:'PRINT — 우리 집 맞춤 혜택 가이드'}
+    {src:'images/dabok_2',size:'full',cap:'BACKGROUND · RESEARCH · SOLUTION'},
+    {src:'images/dabok_3',size:'full',cap:'LOGO · CHARACTER · APP ICON · COLOR (MAIN #FF6B86)'},
+    {src:'images/dabok_4',size:'full',cap:'MOBILE UI/UX — 마이홈 · 기록 · 지원 · 마켓 · 커뮤니티'},
+    {src:'images/dabok_5',size:'full',cap:'PRINT — 우리 집 맞춤 혜택 가이드'},
+    {src:'mp4/원본영상_UIUX_DABOK 다복_박수빈, 임송운.mp4',type:'video',size:'full',cap:'PROMOTION VIDEO'}
   ]
 },
 {
   id:'dabok-motion', cat:'2d-motion', title:'2D MOTION', sub:'DABOK PROMOTION VIDEO', field:'2D Motion Graphic', year:'2026',
   short:'DABOK 서비스를 소개하는 2D 모션그래픽 홍보 영상.',
-  hero:'assets/motion/hero.jpg', video:'',
+  hero:'images/dabok_6', video:'',
   bg:'linear-gradient(135deg,#ff6b86,#ffb3c2 55%,#fff1f4)', accent:'#ff6b86',
   meta:{period:'2026.03 ~ 2026.11',tools:'After Effects',time:'01:03'},
   intro:'DABOK 홍보 영상 작업입니다. (키워드: motion graphic / UXUI / design / aftereffects, 러닝타임 01:03)',
   cols:[],
   gallery:[
-    {src:'assets/motion/video-main.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
-    {src:'assets/motion/frames.jpg',size:'full',cap:'FINAL FRAMES'}
+    {src:'mp4/원본영상_UIUX_DABOK 다복_박수빈, 임송운.mp4',type:'video',size:'full',cap:'FINAL VIDEO (01:03)'},
+    {src:'images/dabok_6',size:'full',cap:'FINAL FRAMES'}
   ]
 }
 ];
@@ -302,10 +298,14 @@ function tick(t){
 if(!reduce)requestAnimationFrame(tick);else S.forEach(p=>p.sv.style.transform=`translate(${p.x}px,${p.y}px)`);
 
 /* ---- media helper (placeholder 자동) ---- */
+/* 확장자 없이 적은 이미지는 jpg/png/jpeg/webp 순서로 자동 탐색 */
+const EXT=['.jpg','.png','.jpeg','.webp','.JPG','.PNG','.JPEG'];
+function nx(el){const i=+el.dataset.i+1;if(i<EXT.length){el.dataset.i=i;el.src=el.dataset.b+EXT[i]}else el.remove()}
 function media(src,isVideo,label,bg,opts=''){
   const ph=`<div class="ph" style="--pg:${bg}"><b>${label||src}</b></div>`;
   if(!src)return ph;
-  const tag=isVideo?`<video src="${src}" muted loop playsinline ${opts} onerror="this.remove()"></video>`:`<img src="${src}" alt="" loading="lazy" onerror="this.remove()">`;
+  const u=encodeURI(src), hasExt=/\.\w{2,4}$/.test(src);
+  const tag=isVideo?`<video src="${u}" muted loop playsinline ${opts} onerror="this.remove()"></video>`:`<img src="${hasExt?u:u+EXT[0]}" data-b="${u}" data-i="0" alt="" ${hasExt?'':'onerror="nx(this)"'} ${hasExt?'onerror="this.remove()"':''}>`;
   return ph+tag;
 }
 const catOf=id=>CATS.find(c=>c.id===id);
