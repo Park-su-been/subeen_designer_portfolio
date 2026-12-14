@@ -36,6 +36,8 @@ header .yr{color:var(--soft)}
 .rv.on{opacity:1;transform:none}
 
 /* HOME */
+.logo{font-weight:100;line-height:0;margin-left:-.5%}
+.logo img{width:min(100%,1500px);height:auto;object-fit:contain}
 .home{min-height:100vh;padding:110px var(--g) 36px;display:flex;flex-direction:column}
 .big{display:flex;align-items:flex-end;font-weight:100;font-size:clamp(64px,15.5vw,230px);line-height:1;letter-spacing:-.02em;margin-left:-.04em}
 .big .h{width:.82em;height:.82em;margin:0 .03em .06em;color:var(--ink);transition:transform 1.2s var(--e)}
@@ -313,9 +315,8 @@ const catOf=id=>CATS.find(c=>c.id===id);
 /* ---- views ---- */
 const V={
 home(){
-  const h=[head(1),head(2),head(3)].map(s=>`<span class="h">${s}</span>`);
   return `<section class="home">
-   <div class="big rv" aria-label="PORTFOLIO">P${h[0]}RTF${h[1]}LI${h[2]}</div>
+   <h1 class="logo rv"><img src="images/logo.png" alt="PORTFOLIO" onerror="this.parentNode.innerHTML='<span class=\'big\'>PORTFOLIO</span>'"></h1>
    <p class="tag rv">${INFO.tagline}</p>
    <a class="enter rv" href="#/works">VIEW WORKS</a>
    <div class="homefoot rv"><div><h3>CONTACT</h3><div class="ct">${INFO.email}<br>@${INFO.instagram}</div></div>
